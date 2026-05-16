@@ -4,7 +4,7 @@
     "chromium-args": "--force-color-profile=srgb --disable-devtools",
     "window": {
         "title": "Project1",
-        "width": 864,
+        "width": 816,
         "height": 540,
         "position": "center",
         "icon": "icon/icon.png"
